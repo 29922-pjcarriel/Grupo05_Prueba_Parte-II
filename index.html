@@ -1,0 +1,161 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+
+<head>
+   <meta charset="utf-8">
+   <title>Prueba</title>
+   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+   <!-- Bootstrap -->
+   <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+   <!-- Tus estilos -->
+   <link rel="stylesheet" href="Recursos/css/estilos.css" type="text/css">
+   <!-- Iconos -->
+   <link rel="stylesheet" href="Recursos/icons/style.css">
+</head>
+
+<body>
+
+   <!-- HEADER -->
+   <div class="container-fluid">
+      <div class="row">
+         <header class="col-xs-12">
+            <div id="header" class="box white">
+               <img src="Recursos/img/logo_ESPE.png" alt="ESPE" class="img-responsive center-block"
+                  style="max-height:100px;">
+            </div>
+         </header>
+      </div>
+   </div>
+
+   <!-- NAVBAR -->
+   <nav id="MenuBar" class="navbar navbar-inverse">
+      <div class="container-fluid">
+
+         <!-- CABECERA -->
+         <div class="navbar-header">
+            <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#main-nav">
+               <span class="icon-bar"></span>
+               <span class="icon-bar"></span>
+               <span class="icon-bar"></span>
+            </button>
+            <span class="navbar-brand no-link">Grupo 5</span>
+         </div>
+
+         <!-- CONTENIDO COLAPSABLE -->
+         <div class="collapse navbar-collapse" id="main-nav">
+
+            <!-- Fila Bootstrap para organizar el contenido -->
+            <div class="row" style="margin:0; display:flex; align-items:center;">
+
+               <!-- Enlaces -->
+               <div class="col-xs-12 col-sm-8 col-md-8">
+                  <ul class="nav navbar-nav">
+                     <li><a href="#">Docente</a></li>
+                     <li><a href="#">Comandante</a></li>
+                     <li class="dropdown">
+                        <a href="#" class="dropdown-toggle" data-toggle="dropdown">Grupos <span
+                              class="caret"></span></a>
+                        <ul class="dropdown-menu">
+                           <li><a href="#">Grupo 1</a></li>
+                           <li><a href="#">Grupo 2</a></li>
+                           <li><a href="#">Grupo 3</a></li>
+                           <li><a href="#">Grupo 4</a></li>
+                           <li><a href="#">Grupo 5</a></li>
+                           <li><a href="#">Grupo 6</a></li>
+                           <li><a href="#">Grupo 7</a></li>
+                        </ul>
+                     </li>
+                  </ul>
+               </div>
+
+               <!-- Buscador -->
+               <div class="col-xs-12 col-sm-4 col-md-4">
+                  <form class="navbar-form" role="search" onsubmit="return false;">
+                     <div class="input-group" style="width:100%;">
+                        <input type="text" class="form-control" placeholder="Buscar...">
+                        <span class="input-group-btn">
+                           <button type="submit" class="btn btn-primary">Buscar</button>
+                        </span>
+                     </div>
+                  </form>
+               </div>
+
+            </div>
+         </div>
+      </div>
+   </nav>
+
+
+   <!-- MAIN GRID -->
+   <div class="container-fluid">
+      <div class="row">
+
+         <!-- LEFT -->
+         <aside class="col-xs-12 col-sm-4 col-md-3 col-lg-2">
+            <div id="leftMenu" class="box white">
+               <a href="#" class="btn btn-success btn-block">
+                  <span class="glyphicon glyphicon-user"></span> Login
+               </a>
+               <a href="#" class="btn btn-success btn-block">
+                  <span class="glyphicon glyphicon-hdd"></span> Registro
+               </a>
+               <a href="#" class="btn btn-success btn-block">
+                  <span class="glyphicon glyphicon-book"></span> Producto
+               </a>
+            </div>
+         </aside>
+
+         <!-- CONTENT -->
+         <main class="col-xs-12 col-sm-8 col-md-6 col-lg-7">
+            <div id="content" class="box soft-green">
+               <h2>Aplicación de Tecnologías WEB</h2>
+               <p>Estudiantes: Pamela Carriel, Karla Molina, Josue Tapia</p>
+               <p>NRC: 29922</p>
+               <p>Grupo 05</p>
+               <p>Fecha: 30 de octubre del 2025</p>
+            </div>
+         </main>
+
+         <!-- RIGHT -->
+         <section class="col-xs-12 col-md-3 col-lg-3">
+            <div id="rightMenu" class="box dark-green">
+               <div class="video-container">
+                  <iframe
+                     src="https://www.youtube.com/embed/_mLQ4BaMPoY?si=kNuk0cFv_siyYX_w&autoplay=1&mute=1&controls=0&loop=1&playlist=_mLQ4BaMPoY&rel=0&modestbranding=1"
+                     title="Video institucional Universidad de las Fuerzas Armadas ESPE 2025" frameborder="0"
+                     allow="autoplay; encrypted-media; fullscreen" allowfullscreen>
+                  </iframe>
+               </div>
+            </div>
+         </section>
+
+
+
+
+      </div>
+
+      <!-- FOOTER -->
+      <div class="row">
+         <footer class="col-xs-12">
+            <div id="footer" class="box green">
+               <a href="https://facebook.com" target="_blank">
+                  <img src="Recursos/icons/icomoon.svg/facebook.svg" alt="Facebook" class="social-icon">
+               </a>
+               <a href="https://twitter.com" target="_blank">
+                  <img src="Recursos/icons/icomoon.svg/twitter.svg" alt="Twitter" class="social-icon">
+               </a>
+               <a href="https://youtube.com" target="_blank">
+                  <img src="Recursos/icons/icomoon.svg/youtube.svg" alt="YouTube" class="social-icon">
+               </a>
+            </div>
+         </footer>
+      </div>
+   </div>
+
+   <!-- SCRIPTS -->
+   <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+   <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+</body>
+
+</html>
